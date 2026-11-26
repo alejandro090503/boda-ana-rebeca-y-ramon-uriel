@@ -1,0 +1,10 @@
+.vercel
+.env*
+.DS_Store
+Thumbs.db
+_src/
+*.mp3
+
+.vercel
+.env*
+.claude/
