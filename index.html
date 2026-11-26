@@ -2027,7 +2027,7 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
     <video id="env-video" src="sobre-apertura.mp4" playsinline webkit-playsinline muted preload="auto"></video>
 
     <!-- Hint inferior -->
-    <p class="envelope-hint" id="env-hint">Toca para abrir</p>
+    <p class="envelope-hint" id="env-hint"><span class="eh-tap" aria-hidden="true"><i></i><i></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V5.5a1.5 1.5 0 013 0V10"/><path d="M12 9.5a1.5 1.5 0 013 0V11"/><path d="M15 10.5a1.5 1.5 0 013 0V15a6 6 0 01-6 6h-.6a5 5 0 01-4.1-2.1L4.6 15a1.6 1.6 0 012.5-2L9 15"/></svg></span><span class="eh-txt">Toca para abrir</span></p>
   </div>
 
   <!-- Overlay blanco global — fuera del sobre para persistir y hacer fade suave a la invitación -->
@@ -2122,7 +2122,6 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
 
     <!-- ── 2. COUNTDOWN ────────────────────────────── -->
     <section id="cuenta" aria-label="Cuenta regresiva">
-      <img class="lazo-sut l-top" src="assets/premium/lazo-sutil.webp" alt="" aria-hidden="true" onerror="this.remove()">
       <img class="ado ado-rosas-a" src="assets/premium/adorno-rosas-a.webp" alt="" aria-hidden="true" onerror="this.remove()">
       <div class="ink-bg" aria-hidden="true" style="--dx:3%;--dy:2%;--rot:1.2deg;--delay:-4s;--op:.55"><img src="ink/ink-top.webp" alt="" decoding="async" onerror="this.remove()"></div>
       <div class="corner-decor tl"></div>
@@ -2218,7 +2217,6 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
 
     <!-- ── 5. ITINERARIO — LUXURY REDESIGN ─────────── -->
     <section id="itinerario" aria-label="Itinerario de la boda">
-      <img class="lazo-sut l-esq" src="assets/premium/lazo-sutil.webp" alt="" aria-hidden="true" onerror="this.remove()">
       <img class="ado ado-filigrana" src="assets/premium/adorno-filigrana.webp" alt="" aria-hidden="true" onerror="this.remove()">
       <div class="ink-bg" aria-hidden="true" style="--dx:-2.5%;--dy:3%;--rot:1.1deg;--delay:-15s;--op:.5"><img src="ink/ink-footer.webp" alt="" decoding="async" onerror="this.remove()"></div>
       <!-- compatibilidad con el JS viejo de la plantilla (gsap sobre #itin-line / .itin-container) -->
@@ -2321,7 +2319,6 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
 
     <!-- ── 7. FAMILIA ──────────────────────────────── -->
     <section id="familia" aria-label="Familia y padrinos">
-      <img class="lazo-sut l-top" src="assets/premium/lazo-sutil.webp" alt="" aria-hidden="true" onerror="this.remove()">
       <div class="ink-bg" aria-hidden="true" style="--dx:-3%;--dy:2.5%;--rot:-1deg;--delay:-11s;--op:.6"><img src="ink/ink-oval.webp" alt="" decoding="async" onerror="this.remove()"></div>
       <p class="label fu">Con la bendición de Dios y de nuestros padres</p>
       <h2 class="title fu">Familia &amp; Padrinos</h2>
@@ -2565,7 +2562,6 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
 
   <!-- ── FOOTER ──────────────────────────────────── -->
   <footer aria-label="Pie de página">
-    <img class="lazo-sut l-top" src="assets/premium/lazo-sutil.webp" alt="" aria-hidden="true" onerror="this.remove()">
     <p class="ft-names">Ana Rebeca &amp; Ramón Uriel</p>
     <p class="ft-date">26 · Diciembre · 2026 · Ixmiquilpan, Hgo.</p>
     <div class="ft-rule"></div>
@@ -3372,13 +3368,56 @@ html body footer{position:relative}
 @media (prefers-reduced-motion:reduce){.lazo-sut{animation:none}}
 
 /* lazo: sin tapar títulos y luminoso sobre fondo oscuro */
-html body #cuenta,html body #familia{padding-top:146px !important}
-html body footer{padding-top:120px !important}
 .lazo-sut{mix-blend-mode:screen;opacity:.55 !important;width:min(150px,40vw) !important}
 .lazo-sut.l-top{top:18px !important;margin-left:calc(min(150px,40vw) / -2) !important}
 .lazo-sut.l-esq{width:min(130px,34vw) !important;right:-18px !important;top:4px !important;opacity:.45 !important}
 
 html body .envelope-hint{color:#6B5214 !important;font-family:'Cormorant Garamond',serif !important;font-weight:700 !important;font-size:16px !important;letter-spacing:.3em !important;text-shadow:0 0 10px rgba(255,255,255,.95),0 0 3px rgba(255,255,255,.9) !important;opacity:1 !important}
+
+/* ===== Sobre: indicador premium ===== */
+html body .envelope-hint{bottom:calc(64px + env(safe-area-inset-bottom)) !important;display:flex !important;align-items:center;gap:12px;
+  padding:13px 24px 13px 16px !important;border-radius:999px;opacity:1 !important;text-shadow:none !important;letter-spacing:0 !important;
+  background:rgba(255,253,247,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  box-shadow:0 10px 34px rgba(110,82,20,.28),0 0 0 1px rgba(212,175,55,.75),inset 0 1px 0 rgba(255,255,255,.9);
+  animation:ehIn 1.1s cubic-bezier(.2,.8,.2,1) .5s both, ehBreath 2.8s ease-in-out 1.6s infinite}
+html body .envelope-hint::after{display:none !important}
+html body .envelope-hint::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;pointer-events:none;
+  background:linear-gradient(110deg,#9A7520 0%,#F6E7A6 22%,#D4AF37 40%,#9A7520 60%,#F6E7A6 80%,#D4AF37 100%);background-size:220% 100%;
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
+  animation:ehRim 3.2s linear infinite}
+.eh-txt{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:17px;letter-spacing:.32em;text-transform:uppercase;padding-left:.32em;
+  background:linear-gradient(100deg,#7A5B12 0%,#7A5B12 38%,#F6E7A6 48%,#D4AF37 52%,#7A5B12 62%,#7A5B12 100%);background-size:260% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:ehSweep 2.8s ease-in-out infinite}
+.eh-tap{position:relative;width:30px;height:30px;flex:0 0 30px;display:grid;place-items:center;color:#8F6E1A}
+.eh-tap svg{width:22px;height:22px;position:relative;z-index:2;animation:ehPress 2.8s ease-in-out infinite}
+.eh-tap i{position:absolute;left:50%;top:38%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:1.5px solid rgba(212,175,55,.85);
+  opacity:0;animation:ehRipple 2.8s ease-out infinite}
+.eh-tap i+i{animation-delay:.45s}
+@keyframes ehIn{from{opacity:0;transform:translate(-50%,18px) scale(.94)}to{opacity:1;transform:translate(-50%,0) scale(1)}}
+@keyframes ehBreath{0%,100%{box-shadow:0 10px 34px rgba(110,82,20,.28),0 0 0 1px rgba(212,175,55,.75),inset 0 1px 0 #fff}
+  50%{box-shadow:0 12px 44px rgba(212,175,55,.55),0 0 0 1px rgba(212,175,55,1),0 0 26px 4px rgba(246,231,166,.65),inset 0 1px 0 #fff}}
+@keyframes ehRim{to{background-position:-220% 0}}
+@keyframes ehSweep{0%{background-position:100% 0}60%,100%{background-position:-60% 0}}
+@keyframes ehPress{0%,18%,100%{transform:translateY(0) scale(1)}9%{transform:translateY(3px) scale(.9)}}
+@keyframes ehRipple{0%,8%{opacity:0;transform:scale(.3)}12%{opacity:.95}60%,100%{opacity:0;transform:scale(1.9)}}
+@media (prefers-reduced-motion:reduce){html body .envelope-hint,.eh-txt,.eh-tap svg,.eh-tap i,html body .envelope-hint::before{animation:none !important}.eh-txt{color:#7A5B12}}
+
+/* ===== Tarjetas: sin fondo blanco, solo el borde brillante ===== */
+html body .db-card{background:transparent !important;background-image:none !important;box-shadow:none !important;border-color:transparent !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+html body .db-card > .db-halo,html body .db-card > .db-sheen,html body .db-card .lev-in > .db-halo,html body .db-card .lev-in > .db-sheen{display:none !important}
+html body .db-card::before{background:none !important}
+html body .db-card .db-line{inset:6px !important;border-color:rgba(212,175,55,.55) !important}
+/* sobre la seda oscura: velo de vidrio oscuro (no blanco) y texto claro */
+html body .lp-sec-seda .db-card{background:rgba(28,28,32,.26) !important}
+html body .lp-sec-seda .cd-item.db-card{background:rgba(28,28,32,.58) !important}
+html body .lp-sec-seda .db-card p,html body .lp-sec-seda .db-card span{text-shadow:0 1px 10px rgba(0,0,0,.55),0 0 2px rgba(0,0,0,.4)}
+html body .lp-sec-seda .db-card,html body .lp-sec-seda .db-card p,html body .lp-sec-seda .db-card span,html body .lp-sec-seda .db-card h3{color:#F7F4EC !important}
+html body .lp-sec-seda .fam-group-title,html body .lp-sec-seda .fam-role,html body .lp-sec-seda .loc-type,html body .lp-sec-seda .rg-note,
+html body .lp-sec-seda .cd-lbl,html body .lp-sec-seda .ad-eyebrow{color:#EBD27E !important}
+html body .lp-sec-seda .fam-name,html body .lp-sec-seda .rg-store{color:#FFFFFF !important;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+html body .lp-sec-seda .cd-num.foil-text{filter:brightness(1.25)}
+/* secciones claras: el texto oscuro se queda */
 </style>
 <script>
 /* Va ANTES del kit Luz Premium (el kit parte .lp-cascada y anima .lp-glints) y después de la seda alternada. */
