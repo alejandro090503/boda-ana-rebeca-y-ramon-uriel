@@ -3370,6 +3370,13 @@ html body footer{position:relative}
 .lazo-sut.l-esq{right:-28px;top:-6px;width:min(170px,44vw);opacity:.36;animation-delay:-5s}
 @keyframes lazoFlota{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
 @media (prefers-reduced-motion:reduce){.lazo-sut{animation:none}}
+
+/* lazo: sin tapar títulos y luminoso sobre fondo oscuro */
+html body #cuenta,html body #familia{padding-top:146px !important}
+html body footer{padding-top:120px !important}
+.lazo-sut{mix-blend-mode:screen;opacity:.55 !important;width:min(150px,40vw) !important}
+.lazo-sut.l-top{top:18px !important;margin-left:calc(min(150px,40vw) / -2) !important}
+.lazo-sut.l-esq{width:min(130px,34vw) !important;right:-18px !important;top:4px !important;opacity:.45 !important}
 </style>
 <script>
 /* Va ANTES del kit Luz Premium (el kit parte .lp-cascada y anima .lp-glints) y después de la seda alternada. */
