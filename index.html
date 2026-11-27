@@ -3252,7 +3252,7 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
   }
 
   /* 15 · velo y 17 · cortina en uniones (sección de ABAJO), alternados */
-  var U = window.LP_UNIONES || { ubicacion: 'seda', dresscode: 'velo', rsvp: 'seda' };
+  var U = window.LP_UNIONES || { ubicacion: 'velo', dresscode: 'velo', rsvp: 'velo' };
   Object.keys(U).forEach(function(id){
     var s = document.getElementById(id);
     if (s && !s.hasAttribute('data-lp-union')) s.setAttribute('data-lp-union', U[id]);
@@ -3418,6 +3418,12 @@ html body .lp-sec-seda .cd-lbl,html body .lp-sec-seda .ad-eyebrow{color:#EBD27E 
 html body .lp-sec-seda .fam-name,html body .lp-sec-seda .rg-store{color:#FFFFFF !important;text-shadow:0 1px 8px rgba(0,0,0,.35)}
 html body .lp-sec-seda .cd-num.foil-text{filter:brightness(1.25)}
 /* secciones claras: el texto oscuro se queda */
+
+html body #cuenta{padding-bottom:150px !important}
+html body .lp-sec-seda .cd-item.db-card{background:rgba(28,28,32,.78) !important}
+html body #cuenta .cd-item .cd-lbl{color:#EBD27E !important}
+html body #cuenta .cd-item .cd-num.foil-text{background-image:linear-gradient(100deg,#D4AF37 0%,#F6E7A6 30%,#FFF8E1 45%,#E9CF7A 60%,#D4AF37 100%) !important;filter:none !important}
+html body #cuenta .cd-item .cd-lbl{font-size:11.5px !important;letter-spacing:.05em !important;padding-left:.05em !important}
 </style>
 <script>
 /* Va ANTES del kit Luz Premium (el kit parte .lp-cascada y anima .lp-glints) y después de la seda alternada. */
