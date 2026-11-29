@@ -2110,8 +2110,8 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
       <div class="ink-bg" aria-hidden="true" style="--dx:3%;--dy:2%;--rot:1.2deg;--delay:-4s;--op:.55"><img src="ink/ink-top.webp" alt="" decoding="async" onerror="this.remove()"></div>
       <div class="corner-decor tl"></div>
       <div class="corner-decor tr"></div>
-      <p class="label fu">Faltan</p>
-      <h2 class="title fu">Nuestro gran día</h2>
+      <p class="label fu">Cuenta regresiva</p>
+      <h2 class="title fu">Faltan para el gran día</h2>
       <p class="subtitle fu">El tiempo vuela cuando esperas algo hermoso</p>
 
       <div class="cd-grid" role="timer" aria-live="polite" aria-label="Tiempo restante para la boda">
@@ -3499,6 +3499,42 @@ html body footer.lp-sec-seda .ft-names,html body footer.lp-sec-seda .ft-names *{
 #itinerario .tl.tl-js .tl-row.on .tl-time,#itinerario .tl.tl-js .tl-row.on .tl-info{opacity:1;transform:none}
 #itinerario .tl.tl-js .tl-row.on .tl-info{transition-delay:.12s}
 @media (prefers-reduced-motion:reduce){#itinerario .tl.tl-js .tl-prog{transform:scaleY(1)}#itinerario .tl.tl-js .tl-row *{opacity:1 !important;transform:none !important}}
+
+/* ===== Botones: oro metálico premium (todos iguales) ===== */
+:root{--oro-btn:linear-gradient(135deg,#6E5012 0%,#A87A22 14%,#D9B451 30%,#F3DE9A 44%,#FFF6D6 50%,#E9CF85 57%,#C59A3A 72%,#8C6A1C 88%,#6E5012 100%)}
+html body .btn-maps,html body .btn-cal,html body #calendar .btn-cal-apple,html body .rg-btn,html body .album-btn,html body #rsvp .rsvp-btn,html body .hs-btn,html body #rsvp .rsvp-toggle-btn.on,html body .hs-switch-btn.is-on,html body .hs-sheet a.is-gold{
+  background:var(--oro-btn) !important;background-size:100% 100% !important;color:#1E1608 !important;-webkit-text-fill-color:#1E1608 !important;
+  border:1px solid #8C6A1C !important;font-weight:700 !important;letter-spacing:.16em !important;text-shadow:0 1px 0 rgba(255,246,214,.6) !important;
+  box-shadow:inset 0 1px 0 rgba(255,250,228,.85),inset 0 -2px 5px rgba(80,55,10,.38),0 0 0 3px rgba(212,175,55,.16),0 10px 24px rgba(60,42,8,.38) !important;
+  position:relative;overflow:hidden;isolation:isolate}
+html body .btn-maps::after,html body .btn-cal::after,html body #calendar .btn-cal-apple::after,html body .rg-btn::after,html body .album-btn::after,html body #rsvp .rsvp-btn::after,html body .hs-btn::after,html body #rsvp .rsvp-toggle-btn.on::after,html body .hs-switch-btn.is-on::after,html body .hs-sheet a.is-gold::after{content:"";position:absolute;top:-20%;bottom:-20%;left:-60%;width:45%;z-index:-1;pointer-events:none;
+  background:linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,252,236,.55) 50%,rgba(255,255,255,0) 100%);transform:skewX(-18deg);
+  animation:oroSheen 6.5s ease-in-out infinite}
+@keyframes oroSheen{0%,62%{left:-60%}100%{left:130%}}
+html body .btn-maps svg,html body .btn-cal svg{color:#1E1608 !important;stroke:#1E1608 !important}
+html body .btn-maps:active,html body .btn-cal:active,html body .rg-btn:active,html body .album-btn:active,html body #rsvp .rsvp-btn:active,html body .hs-btn:active{transform:scale(.97)}
+/* botones de opción y secundarios: contorno dorado */
+html body #rsvp .rsvp-toggle-btn:not(.on),html body #rsvp .rsvp-editar-btn,html body .hs-switch-btn:not(.is-on){
+  background:#FFFDF6 !important;color:#6E5012 !important;border:1.5px solid #C59A3A !important;font-weight:700 !important;box-shadow:0 4px 12px rgba(110,80,18,.12) !important}
+@media (prefers-reduced-motion:reduce){html body .btn-maps::after,html body .btn-cal::after,html body #calendar .btn-cal-apple::after,html body .rg-btn::after,html body .album-btn::after,html body #rsvp .rsvp-btn::after,html body .hs-btn::after,html body #rsvp .rsvp-toggle-btn.on::after,html body .hs-switch-btn.is-on::after,html body .hs-sheet a.is-gold::after{animation:none;display:none}}
+/* ===== Contador centrado verticalmente, sin esquinas sueltas ===== */
+html body #cuenta.lp-sec-seda{padding-top:104px !important;padding-bottom:196px !important}
+html body #cuenta .corner-decor{display:none !important}
+
+html body .btn-maps,html body .btn-cal{font-size:14px !important;letter-spacing:.12em !important;min-height:50px;padding-left:22px !important;padding-right:22px !important}
+/* ===== Botón de música premium: aro de oro metálico + mármol ===== */
+html body #music-btn{width:58px !important;height:58px !important;
+  background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.10),rgba(255,255,255,0) 45%),#0B0B0E url(assets/premium/mg-boton.webp) center/cover no-repeat !important;
+  box-shadow:0 10px 26px rgba(0,0,0,.45),inset 0 0 12px rgba(0,0,0,.7) !important}
+html body #music-btn::before{content:"";position:absolute;inset:-3px;border-radius:50%;padding:3px;pointer-events:none;
+  background:conic-gradient(from 210deg,#6E5012,#D9B451,#FFF6D6,#C59A3A,#8C6A1C,#F3DE9A,#6E5012);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+html body #music-btn::after{content:"";position:absolute;inset:-9px;border-radius:50%;pointer-events:none;border:1px dashed rgba(212,175,55,.55);opacity:0;transition:opacity .6s ease}
+html body #music-btn.playing::after,html body #music-btn.is-playing::after{opacity:1;animation:mbGira 14s linear infinite}
+@keyframes mbGira{to{transform:rotate(360deg)}}
+html body #music-btn .mb-note{width:27px !important;height:27px !important;filter:drop-shadow(0 1px 1px rgba(0,0,0,.8)) drop-shadow(0 0 6px rgba(212,175,55,.35))}
+html body #music-btn .mb-bars i{width:3.5px !important;background:linear-gradient(to top,#8C6A1C,#D9B451 50%,#FFF6D6) !important}
+@media (prefers-reduced-motion:reduce){html body #music-btn.playing::after{animation:none}}
 </style>
 <script>
 /* Va ANTES del kit Luz Premium (el kit parte .lp-cascada y anima .lp-glints) y después de la seda alternada. */
