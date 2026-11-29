@@ -11,8 +11,8 @@
   <meta property="og:title"       content="Rebeca &amp; Uriel · 26 · XII · 2026" />
   <meta property="og:description" content="Nos casamos y queremos que estés ahí. Ixmiquilpan, Hidalgo — 26 de diciembre de 2026 · Abre tu invitación" />
   <meta property="og:url"         content="https://boda-ana-rebeca-y-ramon-uriel.vercel.app/" />
-  <meta property="og:image"       content="https://boda-ana-rebeca-y-ramon-uriel.vercel.app/og-image.jpg?v=2" />
-  <meta property="og:image:secure_url" content="https://boda-ana-rebeca-y-ramon-uriel.vercel.app/og-image.jpg?v=2" />
+  <meta property="og:image"       content="https://boda-ana-rebeca-y-ramon-uriel.vercel.app/og-image.jpg?v=3" />
+  <meta property="og:image:secure_url" content="https://boda-ana-rebeca-y-ramon-uriel.vercel.app/og-image.jpg?v=3" />
   <meta property="og:image:type"  content="image/jpeg" />
   <meta property="og:image:width"  content="1200" />
   <meta property="og:image:height" content="630" />
@@ -24,7 +24,7 @@
   <meta name="twitter:title"       content="Rebeca &amp; Uriel · 26 · XII · 2026" />
   <meta name="twitter:description" content="Nos casamos y queremos que estés ahí. Ixmiquilpan, Hidalgo — 26 de diciembre de 2026" />
   <meta name="twitter:url"         content="https://boda-ana-rebeca-y-ramon-uriel.vercel.app/" />
-  <meta name="twitter:image"       content="https://boda-ana-rebeca-y-ramon-uriel.vercel.app/og-image.jpg?v=2" />
+  <meta name="twitter:image"       content="https://boda-ana-rebeca-y-ramon-uriel.vercel.app/og-image.jpg?v=3" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -3445,6 +3445,12 @@ html body .lp-sec-seda h2,html body .lp-sec-seda h2 *{background:none !important
   color:#F6E7A6 !important;-webkit-text-fill-color:#F6E7A6 !important;opacity:1 !important;filter:none !important;
   text-shadow:0 0 14px rgba(0,0,0,.95),0 2px 5px rgba(0,0,0,.85) !important}
 html body .lp-sec-seda h2{font-size:clamp(30px,9vw,38px) !important;font-weight:600 !important}
+
+/* halo degradado detrás de los nombres del hero */
+html body #hero .hx-name{position:relative;isolation:isolate}
+html body #hero .hx-name::before{content:"";position:absolute;left:-16%;right:-16%;top:-14%;bottom:-14%;z-index:-1;pointer-events:none;border-radius:50%;
+  background:radial-gradient(ellipse at center,rgba(8,8,10,.7) 0%,rgba(8,8,10,.52) 38%,rgba(8,8,10,.22) 60%,rgba(8,8,10,0) 75%)}
+html body #hero .hx-date,html body #hero .hx-place{text-shadow:0 0 14px rgba(0,0,0,.85),0 1px 4px rgba(0,0,0,.8) !important}
 </style>
 <script>
 /* Va ANTES del kit Luz Premium (el kit parte .lp-cascada y anima .lp-glints) y después de la seda alternada. */
