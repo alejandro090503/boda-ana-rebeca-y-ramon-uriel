@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>Ana Rebeca &amp; Ramón Uriel · 26·12·2026</title>
-  <meta name="description" content="Estás invitado a la boda de Ana Rebeca &amp; Ramón Uriel. Sábado 26 de diciembre de 2026, Ixmiquilpan, Hidalgo." />
+  <title>Rebeca &amp; Uriel · 26·12·2026</title>
+  <meta name="description" content="Estás invitado a la boda de Rebeca &amp; Uriel. Sábado 26 de diciembre de 2026, Ixmiquilpan, Hidalgo." />
 
   <!-- ── Open Graph — card bonita en WhatsApp, iMessage, Telegram ── -->
   <meta property="og:type"        content="website" />
-  <meta property="og:title"       content="Ana Rebeca &amp; Ramón Uriel · 26 · XII · 2026" />
+  <meta property="og:title"       content="Rebeca &amp; Uriel · 26 · XII · 2026" />
   <meta property="og:description" content="Nos casamos y queremos que estés ahí. Ixmiquilpan, Hidalgo — 26 de diciembre de 2026 · Abre tu invitación" />
   <meta property="og:url"         content="https://boda-ana-rebeca-y-ramon-uriel.vercel.app/" />
   <meta property="og:image"       content="https://boda-ana-rebeca-y-ramon-uriel.vercel.app/og-image.jpg?v=2" />
@@ -16,12 +16,12 @@
   <meta property="og:image:type"  content="image/jpeg" />
   <meta property="og:image:width"  content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt"   content="Sobre de invitación de Ana Rebeca y Ramón Uriel" />
+  <meta property="og:image:alt"   content="Sobre de invitación de Rebeca y Uriel" />
   <meta property="og:locale"      content="es_MX" />
 
   <!-- ── Twitter / X card ── -->
   <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:title"       content="Ana Rebeca &amp; Ramón Uriel · 26 · XII · 2026" />
+  <meta name="twitter:title"       content="Rebeca &amp; Uriel · 26 · XII · 2026" />
   <meta name="twitter:description" content="Nos casamos y queremos que estés ahí. Ixmiquilpan, Hidalgo — 26 de diciembre de 2026" />
   <meta name="twitter:url"         content="https://boda-ana-rebeca-y-ramon-uriel.vercel.app/" />
   <meta name="twitter:image"       content="https://boda-ana-rebeca-y-ramon-uriel.vercel.app/og-image.jpg?v=2" />
@@ -2021,7 +2021,7 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
   <div id="envelope-screen" role="button" aria-label="Toca para abrir tu invitación">
 
     <!-- Imagen estática del sobre (IA generada) -->
-    <img id="env-image" src="sobre.jpg" alt="Sobre invitación Ana Rebeca &amp; Ramón Uriel" />
+    <img id="env-image" src="sobre.jpg" alt="Sobre invitación Rebeca &amp; Uriel" />
 
     <!-- Video de apertura (IA generada) — oculto hasta el tap -->
     <video id="env-video" src="sobre-apertura.mp4" playsinline webkit-playsinline muted preload="auto"></video>
@@ -2047,19 +2047,19 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
 
   <!-- MUSIC BUTTON -->
 <button id="music-btn" type="button" aria-label="Reproducir música" aria-pressed="false">
-  <span class="vinyl-halo" aria-hidden="true"></span>
-  <span class="vinyl-spin" aria-hidden="true">
-    <span class="vinyl-disc"></span>
-  </span>
-  <span class="vinyl-shine" aria-hidden="true"></span>
-  <img class="vinyl-needle" src="assets/aguja.webp" alt="" width="46" height="72" draggable="false">
-  <span class="vinyl-needle-fb" aria-hidden="true"></span>
+  <svg class="mb-note" viewBox="0 0 24 24" aria-hidden="true">
+    <defs><linearGradient id="mbFoil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6E7A6"/><stop offset=".5" stop-color="#D4AF37"/><stop offset="1" stop-color="#9A7520"/></linearGradient></defs>
+    <path d="M9 17.5V5.8l10-2v11.4" fill="none" stroke="url(#mbFoil)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="6.6" cy="17.6" rx="2.9" ry="2.3" fill="url(#mbFoil)"/>
+    <ellipse cx="16.6" cy="15.3" rx="2.9" ry="2.3" fill="url(#mbFoil)"/>
+  </svg>
+  <span class="mb-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
   <span id="ico-play" hidden></span>
   <span id="ico-pause" hidden></span>
 </button>
 
 <audio id="bg-audio" loop preload="none" aria-hidden="true">
-  <source src="https://bsjoelxktbvlavfoozhk.supabase.co/storage/v1/object/public/fotos-clientes/audio/boda-ana-rebeca-y-ramon-uriel/cancion.mp3" type="audio/mpeg">
+  <source src="https://bsjoelxktbvlavfoozhk.supabase.co/storage/v1/object/public/fotos-clientes/audio/boda-ana-rebeca-y-ramon-uriel/cancion-v2.mp3" type="audio/mpeg">
 </audio>
 
   <!-- ════════════════════════════════════
@@ -2079,26 +2079,10 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
       <div id="particles" aria-hidden="true"></div>
 
       <div class="hx-content">
-        <svg class="hx-ornament" viewBox="0 0 200 40" fill="none" aria-hidden="true">
-          <defs>
-            <linearGradient id="hxFoil" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#F6E7A6"/><stop offset=".5" stop-color="#D4AF37"/><stop offset="1" stop-color="#F6E7A6"/>
-            </linearGradient>
-          </defs>
-          <g stroke="url(#hxFoil)" stroke-width=".8" fill="none" opacity=".95">
-            <path d="M10 20 Q40 8 70 20"/>
-            <path d="M130 20 Q160 8 190 20"/>
-            <circle cx="100" cy="20" r="4"/>
-            <circle cx="100" cy="20" r="1.5" fill="url(#hxFoil)" stroke="none"/>
-            <path d="M75 20 L95 20"/>
-            <path d="M105 20 L125 20"/>
-          </g>
-        </svg>
-        <div class="hx-eyebrow" id="hero-eyebrow">Save the date</div>
-        <h1 class="hx-name" id="hero-names" aria-label="Ana Rebeca y Ramón Uriel">
-          <span class="hx-name-a" data-split="Ana Rebeca" aria-hidden="true">Ana Rebeca</span>
+        <h1 class="hx-name" id="hero-names" aria-label="Rebeca y Uriel">
+          <span class="hx-name-a" data-split="Rebeca" aria-hidden="true">Rebeca</span>
           <span class="hx-and" aria-hidden="true">&amp;</span>
-          <span class="hx-name-b" data-split="Ramón Uriel" aria-hidden="true">Ramón Uriel</span>
+          <span class="hx-name-b" data-split="Uriel" aria-hidden="true">Uriel</span>
         </h1>
         <div class="hx-date" id="hero-date">
           <span>26</span><span class="sep">·</span><span>Diciembre</span><span class="sep">·</span><span>2026</span>
@@ -2106,7 +2090,7 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
         <div class="hx-place" id="hero-city">Ixmiquilpan · Hidalgo</div>
       </div>
 
-      <div class="hx-scroll" id="hero-scroll" aria-hidden="true">Descubre</div>
+      
       <div class="hx-fade" aria-hidden="true"></div>
     </section>
 
@@ -2116,7 +2100,7 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
         <p>Hay momentos en la vida que son irrepetibles, pero compartirlos con las personas que más quieres los vuelven inolvidables</p>
       </blockquote>
       <div class="fr-orn fu" aria-hidden="true"><i></i><b></b><i></i></div>
-      <p class="fr-sign fu">Ana Rebeca &amp; Ramón Uriel</p>
+      <p class="fr-sign fu">Rebeca &amp; Uriel</p>
     </section>
 
 
@@ -2153,9 +2137,7 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
     <!-- ── 3. UBICACIÓN ────────────────────────────── -->
     <section id="ubicacion" aria-label="Lugares del evento">
       <div class="ink-bg flip" aria-hidden="true" style="--dx:2.5%;--dy:-3%;--rot:1.2deg;--delay:-7s;--op:.55"><img src="ink/ink-corner.webp" alt="" decoding="async" onerror="this.remove()"></div>
-      <p class="label fu">Nos encontramos aquí</p>
-      <h2 class="title fu">Dónde celebraremos</h2>
-      <p class="subtitle fu">Te esperamos con los brazos abiertos</p>
+      <p class="subtitle fu sub-solo">Te esperamos con los brazos abiertos</p>
 
       <div class="loc-cards">
         <article class="loc-card fu">
@@ -2198,10 +2180,10 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
       <h2 class="title fu">Agéndalo ya</h2>
       <p class="subtitle fu">Guarda esta fecha especial en tu calendario</p>
       <a
-        href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Boda+Ana+Rebeca+%26+Ram%C3%B3n+Uriel&amp;dates=20261226T160000%2F20261227T020000&amp;ctz=America%2FMexico_City&amp;details=Ceremonia+religiosa+4%3A00+p.m.+Parroquia+de+San+Miguel+Arc%C3%A1ngel+%7C+Recepci%C3%B3n+6%3A00+p.m.+Finca+Santa+Mar%C3%ADa&amp;location=Parroquia+de+San+Miguel+Arc%C3%A1ngel%2C+Nicol%C3%A1s+Romero+34%2C+Ixmiquilpan%2C+Hgo."
+        href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Boda+Rebeca+%26+Uriel&amp;dates=20261226T160000%2F20261227T020000&amp;ctz=America%2FMexico_City&amp;details=Ceremonia+religiosa+4%3A00+p.m.+Parroquia+de+San+Miguel+Arc%C3%A1ngel+%7C+Recepci%C3%B3n+6%3A00+p.m.+Finca+Santa+Mar%C3%ADa&amp;location=Parroquia+de+San+Miguel+Arc%C3%A1ngel%2C+Nicol%C3%A1s+Romero+34%2C+Ixmiquilpan%2C+Hgo."
         target="_blank" rel="noopener noreferrer"
         class="btn-cal fu"
-        aria-label="Agregar la boda de Ana Rebeca y Ramón Uriel a Google Calendar"
+        aria-label="Agregar la boda de Rebeca y Uriel a Google Calendar"
       >
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <rect x="3" y="4" width="18" height="18" rx="2"/>
@@ -2213,52 +2195,43 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
         </svg>
         Agregar a Google Calendar
       </a>
+      <a href="evento-boda.ics" class="btn-cal btn-cal-apple fu" aria-label="Agregar la boda de Rebeca y Uriel al calendario de iPhone o Apple">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="18" rx="2"/>
+          <line x1="16" y1="2" x2="16" y2="6"/>
+          <line x1="8"  y1="2" x2="8"  y2="6"/>
+          <line x1="3"  y1="10" x2="21" y2="10"/>
+          <line x1="12" y1="14" x2="12" y2="18"/>
+          <line x1="10" y1="16" x2="14" y2="16"/>
+        </svg>
+        Agregar a Calendario de iPhone
+      </a>
     </section>
 
     <!-- ── 5. ITINERARIO — LUXURY REDESIGN ─────────── -->
-    <section id="itinerario" aria-label="Itinerario de la boda">
-      <img class="ado ado-filigrana" src="assets/premium/adorno-filigrana.webp" alt="" aria-hidden="true" onerror="this.remove()">
-      <div class="ink-bg" aria-hidden="true" style="--dx:-2.5%;--dy:3%;--rot:1.1deg;--delay:-15s;--op:.5"><img src="ink/ink-footer.webp" alt="" decoding="async" onerror="this.remove()"></div>
-      <!-- compatibilidad con el JS viejo de la plantilla (gsap sobre #itin-line / .itin-container) -->
-      <div class="itin-container" hidden><div class="itin-line" id="itin-line"></div></div>
-
-      <p class="label fu">El programa</p>
+<section id="itinerario" aria-label="Itinerario de la boda">
       <h2 class="title fu">Itinerario</h2>
-      <div class="ornament-divider fu" aria-hidden="true">
-        <div class="line"></div>
-        <div class="diamond"></div>
-        <div class="line"></div>
-      </div>
-
-      <div class="di-iti" id="sIti" role="list">
-        <svg class="di-svg" aria-hidden="true"><polyline id="sItiLine" pathLength="1" points=""></polyline></svg>
-
-        <div class="di-row" role="listitem">
-          <span class="di-dot" aria-hidden="true"></span>
-          <div class="di-txt">
-            <time class="di-h" datetime="2026-12-26T16:00"><span class="di-n">4:00</span><span class="di-m">p.m.</span></time>
-            <p class="di-e">Ceremonia religiosa</p>
-            <p class="di-l">Parroquia de San Miguel Arcángel</p>
-          </div>
+      <div class="ornament-divider fu" aria-hidden="true"><div class="line"></div><div class="diamond"></div><div class="line"></div></div>
+      <div class="it-list">
+        <div class="it-row fu">
+          <p class="it-time">4:00 p.m.</p>
+          <p class="it-ev">Ceremonia religiosa</p>
+          <p class="it-pl">Parroquia de San Miguel Arcángel</p>
         </div>
-
-        <div class="di-row" role="listitem">
-          <span class="di-dot" aria-hidden="true"></span>
-          <div class="di-txt">
-            <time class="di-h" datetime="2026-12-26T18:00"><span class="di-n">6:00</span><span class="di-m">p.m.</span></time>
-            <p class="di-e">Recepción</p>
-            <p class="di-l">Finca Santa María</p>
-          </div>
+        <div class="it-sep" aria-hidden="true"><i></i><b></b><i></i></div>
+        <div class="it-row fu">
+          <p class="it-time">6:00 p.m.</p>
+          <p class="it-ev">Recepción</p>
+          <p class="it-pl">Finca Santa María</p>
         </div>
-
-        <div class="di-row" role="listitem">
-          <span class="di-dot" aria-hidden="true"></span>
-          <div class="di-txt">
-            <time class="di-h" datetime="2026-12-26T18:30"><span class="di-n">6:30</span><span class="di-m">p.m.</span></time>
-            <p class="di-e">Cena</p>
-          </div>
+        <div class="it-sep" aria-hidden="true"><i></i><b></b><i></i></div>
+        <div class="it-row fu">
+          <p class="it-time">6:30 p.m.</p>
+          <p class="it-ev">Cena</p>
+          <p class="it-pl">Finca Santa María</p>
         </div>
       </div>
+      <div class="itin-container" hidden><div class="itin-line" id="itin-line"></div></div>
     </section>
 
 
@@ -2293,27 +2266,19 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
 
   <div class="dc-colors dc-avoid-block fu">
     <h3 class="dc-sub">Colores a evitar</h3>
-    <div class="dc-swatches dc-cols-3" role="list" aria-label="Colores a evitar">
+    <div class="dc-swatches dc-cols-2" role="list" aria-label="Colores a evitar">
       <div class="dc-swatch" role="listitem" style="--d:0s">
         <span class="dc-ball is-light" aria-hidden="true"><i style="background:#ffffff"></i></span>
         <span class="dc-sw-name">Blanco</span>
       </div>
       <div class="dc-swatch" role="listitem" style="--d:-1.1s">
-        <span class="dc-ball" aria-hidden="true"><i style="background:#000006"></i></span>
-        <span class="dc-sw-name">Negro</span>
-      </div>
-      <div class="dc-swatch" role="listitem" style="--d:-2.2s">
-        <span class="dc-ball" aria-hidden="true"><i style="background:#d80700"></i></span>
-        <span class="dc-sw-name">Rojo</span>
+        <span class="dc-ball" aria-hidden="true"><i style="background:#800020"></i></span>
+        <span class="dc-sw-name">Borgoña</span>
       </div>
     </div>
     <p class="dc-avoid">Por favor evitar estos colores</p>
   </div>
 
-  <div class="dc-colors dc-suggest-block fu">
-    <h3 class="dc-sub">Colores sugeridos</h3>
-    <p class="dc-pending">Por confirmar</p>
-  </div>
 </section>
 
 
@@ -2328,7 +2293,7 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
         <p class="fam-group-title">Padres de la novia</p>
         <div class="fam-row">
           <span class="fam-role">Mamá</span>
-          <span class="fam-name">María Chávez Olguín</span>
+          <span class="fam-name"><svg class="fam-cross" viewBox="0 0 12 20" aria-label="In memoriam" role="img"><path d="M5 0h2v6h5v2H7v12H5V8H0V6h5z" fill="currentColor"/></svg><span>María Chávez Olguín</span></span>
         </div>
       </div>
 
@@ -2419,36 +2384,7 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
   </script>
 </section>
 
-    <section id="galeria" aria-label="Galería de fotos">
-      <div class="ink-bg flipy" aria-hidden="true" style="--dx:-3%;--dy:-2.5%;--rot:1deg;--delay:-9s;--op:.55"><img src="ink/ink-oval.webp" alt="" decoding="async" onerror="this.remove()"></div>
-      <div class="gx-head">
-        <p class="gx-lbl fu">Nuestros momentos</p>
-        <h2 class="gx-ttl fu">Galería</h2>
-        <div class="gx-line fu" aria-hidden="true"></div>
-      </div>
-      <div class="fu">
-        <div class="wheel-scene" id="wheel-scene">
-          <div class="wheel-ring" id="wheel-ring">
-            <!-- PENDIENTE: fotos del cliente (placeholders de la plantilla 6, boda-zaira-y-alexis). Sin loading="lazy": el anillo es 3D. -->
-            <div class="wheel-card"><img src="fotos/novios-1.jpg" alt="Ana Rebeca y Ramón Uriel" decoding="async"><!-- PENDIENTE: foto del cliente --></div>
-            <div class="wheel-card"><img src="fotos/novios-2.jpg" alt="Ana Rebeca y Ramón Uriel" decoding="async"><!-- PENDIENTE: foto del cliente --></div>
-            <div class="wheel-card"><img src="fotos/novios-3.jpg" alt="Ana Rebeca y Ramón Uriel" decoding="async"><!-- PENDIENTE: foto del cliente --></div>
-            <div class="wheel-card"><img src="fotos/novios-1.jpg" alt="Ana Rebeca y Ramón Uriel" decoding="async"><!-- PENDIENTE: foto del cliente --></div>
-            <div class="wheel-card"><img src="fotos/novios-2.jpg" alt="Ana Rebeca y Ramón Uriel" decoding="async"><!-- PENDIENTE: foto del cliente --></div>
-            <div class="wheel-card"><img src="fotos/novios-3.jpg" alt="Ana Rebeca y Ramón Uriel" decoding="async"><!-- PENDIENTE: foto del cliente --></div>
-            <div class="wheel-card"><img src="fotos/novios-1.jpg" alt="Ana Rebeca y Ramón Uriel" decoding="async"><!-- PENDIENTE: foto del cliente --></div>
-            <div class="wheel-card"><img src="fotos/novios-2.jpg" alt="Ana Rebeca y Ramón Uriel" decoding="async"><!-- PENDIENTE: foto del cliente --></div>
-            <div class="wheel-card"><img src="fotos/novios-3.jpg" alt="Ana Rebeca y Ramón Uriel" decoding="async"><!-- PENDIENTE: foto del cliente --></div>
-            <div class="wheel-card"><img src="fotos/novios-1.jpg" alt="Ana Rebeca y Ramón Uriel" decoding="async"><!-- PENDIENTE: foto del cliente --></div>
-            <div class="wheel-card"><img src="fotos/novios-2.jpg" alt="Ana Rebeca y Ramón Uriel" decoding="async"><!-- PENDIENTE: foto del cliente --></div>
-            <div class="wheel-card"><img src="fotos/novios-3.jpg" alt="Ana Rebeca y Ramón Uriel" decoding="async"><!-- PENDIENTE: foto del cliente --></div>
-          </div>
-        </div>
-      </div>
-      <p class="gx-hint fu">arrastra para girar · toca para ampliar</p>
-    </section>
-
-    <section id="adultos" aria-label="Solo adultos">
+<section id="adultos" aria-label="Niños">
       <div class="ad-card fu">
         <svg class="ad-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
           <defs>
@@ -2457,15 +2393,11 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
             </linearGradient>
           </defs>
           <g stroke="url(#adFoil)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16 10h14l-1.5 13a5.5 5.5 0 0 1-11 0z"/>
-            <path d="M23 28.5V46M17 48h12"/>
-            <path d="M34 10h14l-1.5 13a5.5 5.5 0 0 1-11 0z" transform="translate(2 0)"/>
-            <path d="M43 28.5V46M37 48h12"/>
-            <path d="M31 6l1 3M26 4l1 3M37 4l-1 3" opacity=".7"/>
+            <path d="M32 52C18 42 10 33 10 24a11 11 0 0 1 22-4 11 11 0 0 1 22 4c0 9-8 18-22 28z"/>
           </g>
         </svg>
-        <p class="ad-eyebrow">Solo adultos</p>
-        <p class="ad-text">Con todo el cariño, hemos decidido que nuestro evento sea exclusivo para adultos. Confiamos en que esta noche puedas disfrutar con nosotros sin preocupaciones. Gracias por tu comprensión.</p>
+        <p class="ad-eyebrow">Niños bienvenidos</p>
+        <p class="ad-text">Los niños son bienvenidos a nuestra celebración. Te pedimos estar al pendiente de ellos en todo momento para evitar accidentes y que todos podamos disfrutar de este día. Gracias por tu apoyo.</p>
       </div>
     </section>
 
@@ -2488,7 +2420,7 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
           </g>
         </svg>
         <p class="rg-store">Liverpool</p>
-        <p class="rg-note">Mesa de regalos de Ana Rebeca &amp; Ramón Uriel</p>
+        <p class="rg-note">Mesa de regalos de Rebeca &amp; Uriel</p>
         <a class="rg-btn" href="https://mesaderegalos.liverpool.com.mx/milistaderegalos/60059567" target="_blank" rel="noopener noreferrer">Ver mesa de regalos</a>
       </div>
     </section>
@@ -2523,7 +2455,7 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
     </svg>
     <span class="rv-div-line"></span>
   </div>
-  <p class="rv-deadline fu">Confirma antes del<br><strong>viernes 20 de noviembre de 2026</strong></p>
+  <p class="rv-deadline fu">Confirma antes del<br><strong>miércoles 2 de diciembre de 2026</strong></p>
 
   <p class="rsvp-hi" id="rsvp-hi" style="display:none"></p>
   <p id="rsvp-pases-note"></p>
@@ -2562,7 +2494,7 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
 
   <!-- ── FOOTER ──────────────────────────────────── -->
   <footer aria-label="Pie de página">
-    <p class="ft-names">Ana Rebeca &amp; Ramón Uriel</p>
+    <p class="ft-names">Rebeca &amp; Uriel</p>
     <p class="ft-date">26 · Diciembre · 2026 · Ixmiquilpan, Hgo.</p>
     <div class="ft-rule"></div>
     <p class="ft-tagline">Con amor · Para siempre</p>
@@ -2767,16 +2699,14 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
     }
     var a = splitChars(document.querySelector('.hx-name-a'));
     var b = splitChars(document.querySelector('.hx-name-b'));
-    if (reduce) { gsap.set('.hx-scroll', { opacity: 1 }); return; }
+    if (reduce) { return; }
     gsap.timeline({ defaults: { ease: 'power4.out' }, delay: 0.15 })
-      .fromTo('.hx-ornament', { opacity: 0, y: -20, scale: .9 }, { opacity: 1, y: 0, scale: 1, duration: 1.2 })
-      .fromTo('.hx-eyebrow', { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 1 }, '-=.7')
-      .fromTo(a, { opacity: 0, y: 60, rotateX: -60 }, { opacity: 1, y: 0, rotateX: 0, duration: 1.1, stagger: .035 }, '-=.5')
+      .fromTo(a, { opacity: 0, y: 60, rotateX: -60 }, { opacity: 1, y: 0, rotateX: 0, duration: 1.1, stagger: .05 })
       .fromTo('.hx-and', { opacity: 0, scale: .4, rotate: -20 }, { opacity: 1, scale: 1, rotate: 0, duration: .9, ease: 'back.out(1.6)' }, '-=.6')
       .fromTo(b, { opacity: 0, y: 60, rotateX: -60 }, { opacity: 1, y: 0, rotateX: 0, duration: 1.1, stagger: .035 }, '-=.7')
       .fromTo('.hx-date > *', { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: .7, stagger: .06, ease: 'power2.out' }, '-=.4')
       .fromTo('.hx-place', { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: .8 }, '-=.4')
-      .to('.hx-scroll', { opacity: 1, duration: .8 }, '-=.3');
+      ;
     gsap.to('#hero-bg', { yPercent: 14, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
     gsap.to('.hx-content', { yPercent: -6, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
   }
@@ -3238,7 +3168,7 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
     s.classList.add('lp-sec-seda');
     relativo(s);
     var cv = nuevo('canvas', 'lp-seda');
-    s.insertBefore(cv, s.firstChild);
+    /* mármol negro estático (CSS): sin canvas de seda */
     if (s === pie){ s.setAttribute('data-lp-borde-bot', 'none'); return; }
     var arriba = colorOrilla(s.previousElementSibling), abajo = colorOrilla(s.nextElementSibling);
     if (arriba) s.setAttribute('data-lp-borde-top', arriba);
@@ -3424,6 +3354,97 @@ html body .lp-sec-seda .cd-item.db-card{background:rgba(28,28,32,.78) !important
 html body #cuenta .cd-item .cd-lbl{color:#EBD27E !important}
 html body #cuenta .cd-item .cd-num.foil-text{background-image:linear-gradient(100deg,#D4AF37 0%,#F6E7A6 30%,#FFF8E1 45%,#E9CF7A 60%,#D4AF37 100%) !important;filter:none !important}
 html body #cuenta .cd-item .cd-lbl{font-size:11.5px !important;letter-spacing:.05em !important;padding-left:.05em !important}
+
+/* ===== Cambios del cliente 28-nov ===== */
+/* — marmol negro con vetas doradas en las secciones oscuras — */
+html body .lp-sec-seda{background-color:#0B0B0E !important;background-size:cover !important;background-position:center !important;background-repeat:no-repeat !important;
+  isolation:isolate;padding-top:150px !important;padding-bottom:150px !important}
+html body #cuenta.lp-sec-seda{background-image:url(assets/premium/marmol-negro-a.webp) !important}
+html body #itinerario.lp-sec-seda{background-image:url(assets/premium/marmol-negro-d.webp) !important}
+html body #familia.lp-sec-seda{background-image:url(assets/premium/marmol-negro-b.webp) !important}
+html body #regalos.lp-sec-seda{background-image:url(assets/premium/marmol-negro-e.webp) !important}
+html body footer.lp-sec-seda{background-color:#0B0B0E !important;background-image:url(assets/premium/marmol-negro-a.webp) !important;background-size:cover !important;padding-top:150px !important;padding-bottom:120px !important}
+/* orillas que se funden al blanco de las vecinas (siempre antes del texto) */
+html body .lp-sec-seda::before,html body .lp-sec-seda::after{display:block !important;content:"" !important;position:absolute;left:0;right:0;height:120px;z-index:0;pointer-events:none;background-image:none}
+html body .lp-sec-seda::before{top:0;background:linear-gradient(to bottom,#fff 0%,rgba(255,255,255,.957) 12.5%,rgba(255,255,255,.843) 25%,rgba(255,255,255,.682) 37.5%,rgba(255,255,255,.5) 50%,rgba(255,255,255,.318) 62.5%,rgba(255,255,255,.157) 75%,rgba(255,255,255,.043) 87.5%,rgba(255,255,255,0) 100%) !important}
+html body .lp-sec-seda::after{bottom:0;background:linear-gradient(to top,#fff 0%,rgba(255,255,255,.957) 12.5%,rgba(255,255,255,.843) 25%,rgba(255,255,255,.682) 37.5%,rgba(255,255,255,.5) 50%,rgba(255,255,255,.318) 62.5%,rgba(255,255,255,.157) 75%,rgba(255,255,255,.043) 87.5%,rgba(255,255,255,0) 100%) !important}
+html body footer.lp-sec-seda::after{display:none !important}
+html body .lp-sec-seda > *:not(canvas){position:relative;z-index:2}
+html body .lp-sec-seda .ado,html body .lp-sec-seda .lazo-sut{display:none !important}
+/* — sin destellos ni parpadeos — */
+html body .db-card .db-flare,html body .db-card .db-sheen,html body .db-card .db-rim i,html body h2 .db-polvo,html body .db-polvo{display:none !important}
+html body .lp-sec-seda .foil-text,html body .lp-sec-seda h2 .foil-text,html body .lp-sec-seda .lp-cascada,html body .lp-sec-seda .lp-cascada *{animation:none !important}
+html body .lp-sec-seda .lp-flare-wrap{display:none !important}
+html body .lp-sec-seda .lp-glints > :not(.tx){display:none !important}
+html body .lp-sec-seda .lp-glints,html body .lp-sec-seda .lp-glints .tx{display:inline !important}
+html body .lev-in{animation:none !important;transform:none !important}
+html body .db-card::before,html body .db-card::after{animation:none !important}
+/* — textos de las secciones oscuras: grandes y claros — */
+html body .lp-sec-seda .label{font-size:15px !important;font-weight:700 !important;letter-spacing:.3em !important;color:#F3DE9A !important;text-shadow:0 1px 10px rgba(0,0,0,.7) !important}
+html body .lp-sec-seda .title{color:#FFF8E1 !important;text-shadow:0 2px 14px rgba(0,0,0,.65) !important}
+html body .lp-sec-seda .title .foil-text{background-image:none !important;color:#F3DE9A !important;-webkit-text-fill-color:#F3DE9A !important}
+html body .lp-sec-seda .subtitle{font-size:20px !important;font-weight:600 !important;color:#FFFFFF !important;text-shadow:0 1px 10px rgba(0,0,0,.7) !important}
+html body .lp-sec-seda .fam-group-title{font-size:15px !important;font-weight:700 !important;color:#F3DE9A !important;letter-spacing:.2em !important}
+html body .lp-sec-seda .fam-role{font-size:14px !important;color:#F3DE9A !important}
+html body .lp-sec-seda .db-card{background:rgba(8,8,10,.55) !important}
+html body .lp-sec-seda .cd-item.db-card{background:rgba(8,8,10,.72) !important}
+html body #cuenta .cd-item .cd-lbl{color:#F3DE9A !important}
+html body #cuenta .cd-item .cd-num.foil-text{filter:none !important}
+html body #cuenta > .label{font-size:17px !important;letter-spacing:.4em !important;color:#FFE9A8 !important;margin-bottom:6px !important}
+html body #regalos .rg-lbl{font-size:15px !important;color:#F3DE9A !important}
+html body #regalos .rg-intro{font-size:19px !important;color:#FFFFFF !important}
+html body footer.lp-sec-seda .ft-date,html body footer.lp-sec-seda .ft-tagline,html body footer.lp-sec-seda .ft-credit{color:#F3EAD0 !important;font-size:15px !important}
+/* ubicación: una sola frase */
+html body #ubicacion .sub-solo{font-size:24px !important;font-style:italic;font-weight:600 !important;color:#7A5B12 !important;margin:0 auto 6px !important}
+html body #ubicacion{padding-top:70px !important}
+/* calendario: dos botones iguales */
+html body #calendar .btn-cal{display:flex !important;width:min(100%,320px);margin:0 auto !important;justify-content:center}
+html body #calendar .btn-cal-apple{margin-top:14px !important;background:linear-gradient(135deg,#2B2B30 0%,#17171A 100%) !important;color:#F3DE9A !important;box-shadow:0 0 0 1px rgba(212,175,55,.8),0 8px 22px rgba(43,43,48,.28) !important}
+/* itinerario formal */
+#itinerario .it-list{max-width:340px;margin:30px auto 0;text-align:center}
+#itinerario .it-row{padding:6px 0}
+#itinerario .it-time{font-family:'Playfair Display',serif;font-weight:600;font-size:36px;line-height:1.1;margin:0;font-variant-numeric:lining-nums;
+  background:linear-gradient(100deg,#D4AF37,#F6E7A6 45%,#D4AF37);-webkit-background-clip:text;background-clip:text;color:transparent}
+#itinerario .it-ev{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:25px;color:#FFFFFF;margin:8px 0 2px;text-shadow:0 1px 10px rgba(0,0,0,.7)}
+#itinerario .it-pl{font-family:'Cormorant Garamond',serif;font-weight:600;font-style:italic;font-size:19px;color:#F3EAD0;margin:0;text-shadow:0 1px 10px rgba(0,0,0,.7)}
+#itinerario .it-sep{display:flex;align-items:center;justify-content:center;gap:10px;margin:18px 0}
+#itinerario .it-sep i{display:block;width:70px;height:1px;background:linear-gradient(90deg,transparent,#D4AF37,transparent)}
+#itinerario .it-sep b{display:block;width:7px;height:7px;background:#D4AF37;transform:rotate(45deg)}
+/* dress code con 2 colores */
+#dresscode .dc-cols-2{grid-template-columns:repeat(2,minmax(96px,1fr));gap:22px 34px}
+/* cruz in memoriam */
+.fam-name .fam-cross{display:inline-block;width:11px;height:19px;margin:0 9px -3px 0;color:#D4AF37;vertical-align:baseline}
+/* niños */
+html body #adultos .ad-text{font-size:18px !important;font-weight:600 !important}
+/* música: botón nuevo (nota dorada sobre mármol negro) */
+html body #music-btn{position:fixed !important;right:16px !important;bottom:calc(15px + env(safe-area-inset-bottom)) !important;width:52px !important;height:52px !important;min-width:44px;min-height:44px;
+  border-radius:50% !important;padding:0 !important;border:0 !important;background:#0B0B0E url(assets/premium/marmol-negro-a.webp) center/cover no-repeat !important;
+  box-shadow:0 8px 22px rgba(0,0,0,.4),0 0 0 1.5px #D4AF37,0 0 0 4px rgba(212,175,55,.16) !important;display:grid;place-items:center;overflow:visible !important}
+html body #music-btn .mb-note{width:26px;height:26px;display:block}
+html body #music-btn .mb-bars{display:none;align-items:flex-end;justify-content:center;gap:3px;height:20px}
+html body #music-btn .mb-bars i{display:block;width:3px;height:100%;border-radius:2px;background:linear-gradient(to top,#9A7520,#F6E7A6);transform-origin:bottom;animation:mbBar 1.3s ease-in-out infinite}
+html body #music-btn .mb-bars i:nth-child(2){animation-delay:-.4s}html body #music-btn .mb-bars i:nth-child(3){animation-delay:-.8s}html body #music-btn .mb-bars i:nth-child(4){animation-delay:-.2s}
+html body #music-btn.playing .mb-note,html body #music-btn.is-playing .mb-note{display:none}
+html body #music-btn.playing .mb-bars,html body #music-btn.is-playing .mb-bars{display:flex}
+@keyframes mbBar{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){html body #music-btn .mb-bars i{animation:none;transform:scaleY(.7)}}
+
+/* contraste: velo oscuro sobre las vetas + sombra de texto */
+html body #cuenta.lp-sec-seda{background-image:linear-gradient(rgba(6,6,8,.4),rgba(6,6,8,.4)),url(assets/premium/marmol-negro-a.webp) !important}
+html body #itinerario.lp-sec-seda{background-image:linear-gradient(rgba(6,6,8,.45),rgba(6,6,8,.45)),url(assets/premium/marmol-negro-d.webp) !important}
+html body #familia.lp-sec-seda{background-image:linear-gradient(rgba(6,6,8,.4),rgba(6,6,8,.4)),url(assets/premium/marmol-negro-b.webp) !important}
+html body #regalos.lp-sec-seda{background-image:linear-gradient(rgba(6,6,8,.45),rgba(6,6,8,.45)),url(assets/premium/marmol-negro-e.webp) !important}
+html body footer.lp-sec-seda{background-image:linear-gradient(rgba(6,6,8,.4),rgba(6,6,8,.4)),url(assets/premium/marmol-negro-a.webp) !important}
+html body .lp-sec-seda .label,html body .lp-sec-seda .title,html body .lp-sec-seda .subtitle,html body .lp-sec-seda .rg-lbl,html body .lp-sec-seda .rg-intro,html body .lp-sec-seda .ft-names{
+  text-shadow:0 0 14px rgba(0,0,0,.95),0 2px 5px rgba(0,0,0,.85) !important}
+html body .hx-date{white-space:nowrap !important;letter-spacing:.2em !important;font-size:17px !important}
+html body .hx-date .sep{margin:0 .15em}
+
+/* títulos de las secciones oscuras: dorado claro sólido y visible */
+html body .lp-sec-seda h2,html body .lp-sec-seda h2 *{background:none !important;background-image:none !important;-webkit-background-clip:border-box !important;background-clip:border-box !important;
+  color:#F6E7A6 !important;-webkit-text-fill-color:#F6E7A6 !important;opacity:1 !important;filter:none !important;
+  text-shadow:0 0 14px rgba(0,0,0,.95),0 2px 5px rgba(0,0,0,.85) !important}
+html body .lp-sec-seda h2{font-size:clamp(30px,9vw,38px) !important;font-weight:600 !important}
 </style>
 <script>
 /* Va ANTES del kit Luz Premium (el kit parte .lp-cascada y anima .lp-glints) y después de la seda alternada. */
@@ -3647,7 +3668,7 @@ window.LP_CONFIG = {
     { sel: '#familia',    pos: 'flujo', w: 92 },
     { sel: 'footer',      pos: 'flujo', w: 92 }
   ];
-  var MONO = window.DV_MONOGRAMA || 'A&R';
+  var MONO = window.DV_MONOGRAMA || 'R&U';
   var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var S = 240, N = S * S, TAU = Math.PI * 2;
 
@@ -3834,122 +3855,7 @@ window.LP_CONFIG = {
   document.addEventListener('visibilitychange', arranca);
 })();
 </script>
-<script>
-/* La línea se dibuja con el scroll (con leve retraso, crece con la velocidad y regresa si suben);
-   la punta lleva una estela de tres capas y un destello que gira con la dirección de la línea;
-   cada punto se enciende con chispa al llegar la luz y se apaga al subir. */
-(function(){
-  'use strict';
-  var zz = document.getElementById('sIti'), line = document.getElementById('sItiLine');
-  if (!zz || !line || zz.dataset.luz) return;
-  zz.dataset.luz = '1';
-  var svg = line.ownerSVGElement, NS = 'http://www.w3.org/2000/svg';
-  var rows = [].slice.call(zz.querySelectorAll('.di-row'));
-  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function poly(cl, antes){
-    var p = document.createElementNS(NS, 'polyline');
-    p.setAttribute('class', cl); p.setAttribute('pathLength', '1');
-    if (antes) svg.insertBefore(p, line); else svg.appendChild(p);
-    return p;
-  }
-  var track = poly('di-track', true);
-  var colas = RM ? [] : [{ el: poly('di-t1'), px: 118 }, { el: poly('di-t2'), px: 74 }, { el: poly('di-t3'), px: 34 }];
-  var head = document.createElement('i'), core = document.createElement('b');
-  head.className = 'di-head'; head.setAttribute('aria-hidden', 'true'); head.appendChild(core);
-  zz.appendChild(head);
-
-  /* geometría: baja por los puntos con una onda suave entre ellos */
-  var pts = [], acum = [0], total = 1, hitos = [];
-  function geo(){
-    var b = zz.getBoundingClientRect();
-    if (!b.width) return;
-    svg.setAttribute('viewBox', '0 0 ' + b.width.toFixed(1) + ' ' + b.height.toFixed(1));
-    var c = rows.map(function(r){
-      var d = r.querySelector('.di-dot').getBoundingClientRect();
-      return [d.left + d.width / 2 - b.left, d.top + d.height / 2 - b.top];
-    });
-    if (!c.length) return;
-    pts = [[c[0][0], 4]]; var idx = [];
-    c.forEach(function(p, i){
-      if (i){
-        var a = c[i - 1], s = i % 2 ? 1 : -1;
-        for (var k = 1; k < 12; k++){ var t = k / 12; pts.push([a[0] + (p[0] - a[0]) * t + Math.sin(t * Math.PI) * 9 * s, a[1] + (p[1] - a[1]) * t]); }
-      }
-      idx.push(pts.length); pts.push(p);
-    });
-    var u = c[c.length - 1], fin = b.height - 4;
-    for (var k2 = 1; k2 <= 6; k2++){ var t2 = k2 / 6; pts.push([u[0] - Math.sin(t2 * Math.PI) * 5, u[1] + (fin - u[1]) * t2]); }
-    var s = pts.map(function(p){ return p[0].toFixed(1) + ',' + p[1].toFixed(1); }).join(' ');
-    [line, track].concat(colas.map(function(k){ return k.el; })).forEach(function(e){ e.setAttribute('points', s); });
-    acum = [0];
-    for (var i = 1; i < pts.length; i++) acum.push(acum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
-    total = acum[acum.length - 1] || 1;
-    hitos = idx.map(function(k){ return acum[k] / total; });
-  }
-  function punto(d){
-    for (var i = 1; i < pts.length; i++){
-      if (d <= acum[i] || i === pts.length - 1){
-        var L = (acum[i] - acum[i - 1]) || 1, k = Math.max(0, Math.min(1, (d - acum[i - 1]) / L)), a = pts[i - 1], b = pts[i];
-        return { x: a[0] + (b[0] - a[0]) * k, y: a[1] + (b[1] - a[1]) * k, ang: Math.atan2(b[1] - a[1], b[0] - a[0]) * 180 / Math.PI };
-      }
-    }
-    return { x: 0, y: 0, ang: 90 };
-  }
-
-  geo();
-  if (RM){
-    line.style.strokeDashoffset = 0;
-    rows.forEach(function(r){ r.classList.add('is-lit'); });
-    addEventListener('resize', geo);
-    return;
-  }
-
-  var meta = 0, p = 0, giro = null, raf = 0, last = 0;
-  function progreso(){
-    var r = zz.getBoundingClientRect(), vh = innerHeight || 1;
-    var x = (vh * .78 - r.top) / (r.height + vh * .2);          /* empieza con su borde a 78 % y termina con el final a 58 % */
-    return Math.max(0, Math.min(1, x));
-  }
-  function pinta(vel){
-    if (pts.length < 2) return;
-    var d = p * total, q = punto(d);
-    line.style.strokeDashoffset = 1 - p;
-    colas.forEach(function(c){
-      var largo = Math.min(d, c.px) / total;
-      c.el.style.strokeDasharray = largo + ' 2';
-      c.el.style.strokeDashoffset = -(p - largo);
-      c.el.style.opacity = p > .002 ? 1 : 0;
-    });
-    if (giro === null) giro = q.ang;
-    giro += (((q.ang - giro + 540) % 360) - 180) * .16;
-    var esc = .8 + Math.min(.42, Math.abs(vel) * 7);
-    head.style.transform = 'translate3d(' + q.x.toFixed(2) + 'px,' + q.y.toFixed(2) + 'px,0) rotate(' + giro.toFixed(2) + 'deg) scale(' + esc.toFixed(3) + ')';
-    head.classList.toggle('is-on', p > .003 && p < .997);
-    rows.forEach(function(r, i){ r.classList.toggle('is-lit', p > .001 && p >= (hitos[i] || 0) - .006); });
-  }
-  function loop(now){
-    raf = 0;
-    if (document.hidden){ last = 0; return; }
-    var dt = last ? Math.min((now - last) / 1000, .05) : .016;
-    last = now;
-    var dv = meta - p;
-    p += dv * (1 - Math.exp(-dt / .17));                        /* sigue al scroll con leve retraso */
-    var quieto = Math.abs(meta - p) < .0005;
-    if (quieto) p = meta;
-    pinta(quieto ? 0 : dv);
-    if (!quieto || Math.abs(((punto(p * total).ang - giro + 540) % 360) - 180) > .4) raf = requestAnimationFrame(loop);
-    else last = 0;
-  }
-  function kick(){ meta = progreso(); if (!raf) raf = requestAnimationFrame(loop); }
-  addEventListener('scroll', kick, { passive: true });
-  addEventListener('resize', function(){ geo(); kick(); });
-  addEventListener('load', function(){ geo(); kick(); });
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ geo(); kick(); });
-  document.addEventListener('visibilitychange', function(){ if (!document.hidden) kick(); });
-  requestAnimationFrame(function(){ geo(); meta = p = progreso(); pinta(0); });
-})();
-</script>
 <script>
 /* Filo de luz, vidrio y destellos en tarjetas; oro líquido + destellos + polvo de luz en títulos y cifras;
    destellos donde la luz pega en el medallón. Corre en window 'load' para alcanzar también los bloques
@@ -4273,8 +4179,8 @@ window.LP_CONFIG = {
   'use strict';
   var API = 'https://panel-invitados.vercel.app/api/confirmar';
   var URL_BODA = 'https://boda-ana-rebeca-y-ramon-uriel.vercel.app';
-  var DEADLINE = new Date('2026-11-20T23:59:59-06:00');
-  var ENFORCE_DEADLINE = false;
+  var DEADLINE = new Date('2026-12-02T23:59:59-06:00');
+  var ENFORCE_DEADLINE = true;
 
   var section = document.getElementById('rsvp');
   if (!section) return;
@@ -4415,76 +4321,7 @@ window.LP_CONFIG = {
   });
 })();
 </script>
-<script>
-(function () {
-  'use strict';
-  var btn = document.getElementById('music-btn');
-  var audio = document.getElementById('bg-audio');
-  if (!btn || !audio) return;
-  var spin = btn.querySelector('.vinyl-spin');
-  var needle = btn.querySelector('.vinyl-needle');
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var on = false, rafId = 0, brakeTimer = 0;
 
-  /* si falta assets/aguja.webp, aparece el brazo de respaldo */
-  if (needle) {
-    var fail = function () { btn.classList.add('no-needle-img'); };
-    needle.addEventListener('error', fail);
-    if (needle.complete && needle.naturalWidth === 0) fail();
-  }
-
-  function getAnim() {
-    if (!spin || !spin.getAnimations) return null;
-    var a = spin.getAnimations();
-    for (var i = 0; i < a.length; i++) { if (a[i].animationName === 'vinylSpin') return a[i]; }
-    return null;
-  }
-
-  /* rampa de velocidad: arranca suave y frena con inercia */
-  function ramp(to, ms, done) {
-    var a = getAnim();
-    if (!a || reduce) { if (done) done(); return; }
-    cancelAnimationFrame(rafId);
-    var from = a.playbackRate, t0 = performance.now();
-    (function step(now) {
-      var k = Math.min(1, (now - t0) / ms);
-      var e = to < from ? 1 - Math.pow(1 - k, 2.4) : k * k * (3 - 2 * k);
-      a.playbackRate = Math.max(0.001, from + (to - from) * e);
-      if (k < 1) { rafId = requestAnimationFrame(step); } else if (done) { done(); }
-    })(t0);
-  }
-
-  function setOn(v) {
-    v = !!v;
-    if (v === on) return;
-    on = v;
-    clearTimeout(brakeTimer);
-    btn.setAttribute('aria-label', on ? 'Pausar música' : 'Reproducir música');
-    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-    if (on) {
-      btn.classList.remove('is-braking');
-      btn.classList.add('is-playing');
-      var a0 = getAnim(); if (a0 && !reduce) a0.playbackRate = 0.05;
-      ramp(1, 500);
-    } else {
-      btn.classList.add('is-braking');   /* mantiene el giro mientras frena */
-      btn.classList.remove('is-playing');
-      ramp(0.02, 1300, function () { btn.classList.remove('is-braking'); var a = getAnim(); if (a) a.playbackRate = 1; });
-      brakeTimer = setTimeout(function () { btn.classList.remove('is-braking'); var a = getAnim(); if (a) a.playbackRate = 1; }, 1600);
-    }
-  }
-
-  /* fuente principal: la clase .playing que pone el JS de la base */
-  new MutationObserver(function (list) {
-    var was = / playing /.test(' ' + (list[0].oldValue || '') + ' ');
-    var now = btn.classList.contains('playing');
-    if (was !== now) setOn(now);   /* ignora los cambios de clase que hace este mismo script */
-  }).observe(btn, { attributes: true, attributeFilter: ['class'], attributeOldValue: true });
-  audio.addEventListener('play', function () { setOn(true); });
-  audio.addEventListener('pause', function () { if (!btn.classList.contains('playing')) setOn(false); });
-  setOn(btn.classList.contains('playing') || !audio.paused);
-})();
-</script>
 <script>
   // El QR se desbloquea solo el día del evento (26-dic-2026); la base además rechaza fotos antes de tiempo.
   (function () {
@@ -4499,7 +4336,7 @@ window.LP_CONFIG = {
 (function(){
   /* ── Menú abajo al centro ── */
   var NOMBRES={hero:'Inicio',frase:'Mensaje',cuenta:'Cuenta regresiva',ubicacion:'Ubicación',calendar:'Agéndalo',itinerario:'Itinerario',
-    dresscode:'Código de vestimenta',familia:'Familia y padrinos',hospedaje:'Hospedaje',galeria:'Galería',adultos:'Solo adultos',
+    dresscode:'Código de vestimenta',familia:'Familia y padrinos',hospedaje:'Hospedaje',adultos:'Niños',
     regalos:'Mesa de regalos',album:'Álbum compartido',rsvp:'Confirmar asistencia'};
   var btn=document.createElement('button');btn.id='elx-menu-btn';btn.type='button';btn.setAttribute('aria-label','Abrir menú');
   btn.innerHTML='<span class="ln"><i></i><i></i><i></i></span>Menú';

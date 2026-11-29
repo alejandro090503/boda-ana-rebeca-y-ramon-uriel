@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Elysium Invitaciones//Boda Rebeca y Uriel//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:boda-rebeca-uriel-20261226@elysium-invitaciones
+DTSTAMP:20261128T000000Z
+DTSTART:20261226T220000Z
+DTEND:20261227T050000Z
+SUMMARY:Boda Rebeca & Uriel
+LOCATION:Parroquia de San Miguel Arcángel\, Nicolás Romero 34\, Centro\, Ixmiquilpan\, Hgo.
+DESCRIPTION:Ceremonia religiosa 4:00 p.m. - Parroquia de San Miguel Arcángel\nRecepción 6:00 p.m. - Finca Santa María\nCena 6:30 p.m.
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Mañana es la boda de Rebeca y Uriel
+END:VALARM
+END:VEVENT
+END:VCALENDAR
