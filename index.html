@@ -2212,25 +2212,23 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
 <section id="itinerario" aria-label="Itinerario de la boda">
       <h2 class="title fu">Itinerario</h2>
       <div class="ornament-divider fu" aria-hidden="true"><div class="line"></div><div class="diamond"></div><div class="line"></div></div>
-      <div class="it-list">
-        <div class="it-row fu">
-          <p class="it-time">4:00 p.m.</p>
-          <p class="it-ev">Ceremonia religiosa</p>
-          <p class="it-pl">Parroquia de San Miguel Arcángel</p>
-        </div>
-        <div class="it-sep" aria-hidden="true"><i></i><b></b><i></i></div>
-        <div class="it-row fu">
-          <p class="it-time">6:00 p.m.</p>
-          <p class="it-ev">Recepción</p>
-          <p class="it-pl">Finca Santa María</p>
-        </div>
-        <div class="it-sep" aria-hidden="true"><i></i><b></b><i></i></div>
-        <div class="it-row fu">
-          <p class="it-time">6:30 p.m.</p>
-          <p class="it-ev">Cena</p>
-          <p class="it-pl">Finca Santa María</p>
-        </div>
-      </div>
+      <ol class="tl" role="list">
+        <li class="tl-row tl-a fu">
+          <div class="tl-time"><span>4:00 p.m.</span></div>
+          <div class="tl-node" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M10 4h4"/><path d="M6 21V11l6-5 6 5v10"/><path d="M10 21v-4a2 2 0 014 0v4"/><path d="M3 21h18"/></svg></div>
+          <div class="tl-info"><p class="tl-ev">Ceremonia religiosa</p><p class="tl-pl">Parroquia de San Miguel Arcángel</p></div>
+        </li>
+        <li class="tl-row tl-b fu">
+          <div class="tl-time"><span>6:00 p.m.</span></div>
+          <div class="tl-node" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h4l-.4 5a1.6 1.6 0 01-3.2 0z"/><path d="M9 10v8M6.5 18h5"/><path d="M13 5h4l-.4 5a1.6 1.6 0 01-3.2 0z"/><path d="M15 12v7M12.5 19h5"/></svg></div>
+          <div class="tl-info"><p class="tl-ev">Recepción</p><p class="tl-pl">Finca Santa María</p></div>
+        </li>
+        <li class="tl-row tl-a fu">
+          <div class="tl-time"><span>6:30 p.m.</span></div>
+          <div class="tl-node" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="5"/><path d="M3 4v5a2 2 0 002 2v9M5 4v3M21 4c-1.5 0-2.8 1.8-2.8 4.5S19 12 20 12v8"/></svg></div>
+          <div class="tl-info"><p class="tl-ev">Cena</p><p class="tl-pl">Finca Santa María</p></div>
+        </li>
+      </ol>
       <div class="itin-container" hidden><div class="itin-line" id="itin-line"></div></div>
     </section>
 
@@ -2276,7 +2274,7 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
         <span class="dc-sw-name">Borgoña</span>
       </div>
     </div>
-    <p class="dc-avoid">Por favor evitar estos colores</p>
+    
   </div>
 
 </section>
@@ -3451,6 +3449,40 @@ html body #hero .hx-name{position:relative;isolation:isolate}
 html body #hero .hx-name::before{content:"";position:absolute;left:-16%;right:-16%;top:-14%;bottom:-14%;z-index:-1;pointer-events:none;border-radius:50%;
   background:radial-gradient(ellipse at center,rgba(8,8,10,.7) 0%,rgba(8,8,10,.52) 38%,rgba(8,8,10,.22) 60%,rgba(8,8,10,0) 75%)}
 html body #hero .hx-date,html body #hero .hx-place{text-shadow:0 0 14px rgba(0,0,0,.85),0 1px 4px rgba(0,0,0,.8) !important}
+
+/* mármol negro y oro REAL (Gemini) */
+html body #cuenta.lp-sec-seda{background-image:linear-gradient(rgba(6,6,8,.18),rgba(6,6,8,.18)),url(assets/premium/mg-diag.webp) !important}
+html body #itinerario.lp-sec-seda{background-image:linear-gradient(rgba(6,6,8,.18),rgba(6,6,8,.18)),url(assets/premium/mg-centro-b.webp) !important}
+html body #familia.lp-sec-seda{background-image:linear-gradient(rgba(6,6,8,.18),rgba(6,6,8,.18)),url(assets/premium/mg-centro.webp) !important}
+html body #regalos.lp-sec-seda{background-image:linear-gradient(rgba(6,6,8,.18),rgba(6,6,8,.18)),url(assets/premium/mg-diag-b.webp) !important}
+html body footer.lp-sec-seda{background-image:linear-gradient(rgba(6,6,8,.18),rgba(6,6,8,.18)),url(assets/premium/mg-pie.webp) !important;background-position:center bottom !important}
+html body #music-btn{background:#0B0B0E url(assets/premium/mg-boton.webp) center/cover no-repeat !important}
+html body #dresscode .dc-swatches{margin-bottom:10px !important}
+
+/* ===== Itinerario premium: línea central dorada con medallones ===== */
+#itinerario .tl{list-style:none;margin:34px auto 0;padding:0;max-width:360px;position:relative}
+#itinerario .tl::before{content:"";position:absolute;left:50%;top:-14px;bottom:-14px;width:1px;transform:translateX(-50%);
+  background:linear-gradient(to bottom,rgba(212,175,55,0),#D4AF37 10%,#F6E7A6 50%,#D4AF37 90%,rgba(212,175,55,0))}
+#itinerario .tl::after{content:"";position:absolute;left:50%;bottom:-22px;width:7px;height:7px;transform:translateX(-50%) rotate(45deg);background:#D4AF37}
+#itinerario .tl-row{display:grid;grid-template-columns:1fr 62px 1fr;align-items:center;padding:30px 0}
+#itinerario .tl-node{grid-column:2;grid-row:1;justify-self:center;width:50px;height:50px;display:grid;place-items:center;color:#F6E7A6;position:relative;z-index:1}
+#itinerario .tl-node::before{content:"";position:absolute;inset:5px;transform:rotate(45deg);background:#0D0D10;
+  border:1px solid #D4AF37;box-shadow:0 0 0 3px #0D0D10,0 0 0 4px rgba(212,175,55,.45),0 6px 18px rgba(0,0,0,.6)}
+#itinerario .tl-node svg{width:22px;height:22px;position:relative}
+#itinerario .tl-time{grid-row:1;font-family:'Playfair Display',serif;font-weight:600;font-size:clamp(22px,6.6vw,27px);line-height:1.1;font-variant-numeric:lining-nums;
+  color:#F6E7A6;text-shadow:0 0 14px rgba(0,0,0,.95),0 2px 5px rgba(0,0,0,.85);white-space:nowrap}
+#itinerario .tl-info{grid-row:1}
+#itinerario .tl-ev{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:21px;line-height:1.2;color:#FFFFFF;margin:0;text-shadow:0 0 12px rgba(0,0,0,.95)}
+#itinerario .tl-pl{font-family:'Cormorant Garamond',serif;font-weight:600;font-style:italic;font-size:16px;line-height:1.3;color:#F3EAD0;margin:4px 0 0;text-shadow:0 0 12px rgba(0,0,0,.95)}
+#itinerario .tl-a .tl-time{grid-column:1;text-align:right !important;padding-right:6px}
+#itinerario .tl-a .tl-info{grid-column:3;text-align:left !important;padding-left:6px}
+#itinerario .tl-b .tl-time{grid-column:3;text-align:left !important;padding-left:6px}
+#itinerario .tl-b .tl-info{grid-column:1;text-align:right !important;padding-right:6px}
+html body main#main-content #itinerario .tl p{text-align:inherit !important}
+/* pie: oro arriba, texto sobre negro */
+html body footer.lp-sec-seda{background-image:linear-gradient(rgba(6,6,8,.25),rgba(6,6,8,.25)),url(assets/premium/mg-pie-b.webp) !important;background-position:center top !important}
+html body footer.lp-sec-seda .ft-names,html body footer.lp-sec-seda .ft-names *{background:none !important;color:#F6E7A6 !important;-webkit-text-fill-color:#F6E7A6 !important;opacity:1 !important;
+  text-shadow:0 0 14px rgba(0,0,0,.95),0 2px 5px rgba(0,0,0,.85) !important;animation:none !important}
 </style>
 <script>
 /* Va ANTES del kit Luz Premium (el kit parte .lp-cascada y anima .lp-glints) y después de la seda alternada. */
