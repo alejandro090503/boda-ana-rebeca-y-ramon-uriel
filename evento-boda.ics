@@ -10,7 +10,7 @@ DTSTART:20261226T220000Z
 DTEND:20261227T050000Z
 SUMMARY:Boda Rebeca & Uriel
 LOCATION:Parroquia de San Miguel Arcángel\, Nicolás Romero 34\, Centro\, Ixmiquilpan\, Hgo.
-DESCRIPTION:Ceremonia religiosa 4:00 p.m. - Parroquia de San Miguel Arcángel\nRecepción 6:00 p.m. - Finca Santa María\nCena 6:30 p.m.
+DESCRIPTION:Ceremonia religiosa 4:00 p.m. - Parroquia de San Miguel Arcángel\nRecepción 6:00 p.m. - Finca Santa María\, Santa María Xigui\, Alfajayucan\nCena 6:30 p.m.
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
