@@ -3553,11 +3553,10 @@ html body .lp-sec-seda > .mm{position:absolute !important;inset:0;z-index:-1 !im
 /* oro líquido: una luz cálida recorre SOLO las vetas (máscara con la forma real de cada veta) */
 .mm-oro{position:absolute;inset:0;overflow:hidden;mix-blend-mode:screen;
   -webkit-mask-repeat:repeat-y;mask-repeat:repeat-y;-webkit-mask-size:100% var(--th);mask-size:100% var(--th);-webkit-mask-position:0 0;mask-position:0 0}
-.mm-oro i{position:absolute;left:-30%;width:160%;height:var(--banda,520px);top:0;
-  background:linear-gradient(180deg,rgba(255,214,120,0) 0%,rgba(255,200,90,.45) 22%,rgba(255,236,180,1) 46%,#FFFFFF 50%,rgba(255,232,165,1) 55%,rgba(255,196,90,.45) 78%,rgba(255,214,120,0) 100%);
-  transform:translate3d(0,-120%,0) rotate(-14deg);animation:mmFluye var(--fl,11s) cubic-bezier(.45,.05,.35,1) infinite;animation-delay:var(--fd,0s);animation-play-state:paused}
-.mm-oro i + i{--banda:260px;opacity:.55;animation-delay:calc(var(--fd,0s) - 4.5s)}
-@keyframes mmFluye{0%{transform:translate3d(0,-60%,0) rotate(-14deg)}72%,100%{transform:translate3d(0,var(--viaje,1400px),0) rotate(-14deg)}}
+.mm-oro i{position:absolute;left:var(--x,0%);top:0;width:var(--w,62%);height:var(--h,380px);border-radius:50%;
+  background:radial-gradient(ellipse at center,rgba(255,248,222,.72) 0%,rgba(255,232,170,.42) 30%,rgba(255,214,130,.16) 52%,rgba(255,214,130,0) 72%);
+  transform:translate3d(0,-110%,0);animation:mmFluye var(--fl,7s) cubic-bezier(.42,0,.58,1) infinite;animation-delay:var(--fd,0s);animation-play-state:paused}
+@keyframes mmFluye{0%{transform:translate3d(0,-110%,0);opacity:0}12%{opacity:1}88%{opacity:1}100%{transform:translate3d(0,var(--viaje,1400px),0);opacity:0}}
 /* tintas claras: suben en bucle */
 .ink-bg.ink-loop img{display:none !important}
 .ink-strip{position:absolute;left:0;top:0;width:100%;opacity:var(--op,.6);will-change:transform;
@@ -4576,7 +4575,13 @@ window.LP_CONFIG = {
     var st = document.createElement('div'); st.className = 'mm-strip'; st.style.backgroundImage = 'url(' + A + 'mgl-' + nombre + '.webp)';
     var oro = document.createElement('div'); oro.className = 'mm-oro';
     var m = 'url(' + A + 'mgv-' + nombre + '.webp)'; oro.style.webkitMaskImage = m; oro.style.maskImage = m;
-    oro.appendChild(document.createElement('i')); oro.appendChild(document.createElement('i'));
+    /* varios destellos suaves, desfasados en posición, tamaño, velocidad y arranque */
+    [[-12,58,340,6.4,0],[42,62,400,7.6,-2.7],[8,48,300,8.4,-5.1],[55,54,360,6.9,-3.9],[24,70,440,9.2,-7.3]].forEach(function(p){
+      var d = document.createElement('i');
+      d.style.setProperty('--x', p[0] + '%'); d.style.setProperty('--w', p[1] + '%'); d.style.setProperty('--h', p[2] + 'px');
+      d.style.setProperty('--fl', p[3] + 's'); d.style.setProperty('--fd', p[4] + 's');
+      oro.appendChild(d);
+    });
     st.appendChild(oro); mm.appendChild(st);
     var v = document.createElement('div'); v.className = 'mm-velo'; mm.appendChild(v);
     host.insertBefore(mm, host.firstChild); host.classList.add('mm-on');
@@ -4601,7 +4606,7 @@ window.LP_CONFIG = {
       c.strip.style.setProperty('--dur', Math.round(th / c.vel) + 's');
       var oro = c.strip.querySelector('.mm-oro');
       if (oro){ oro.style.setProperty('--th', th + 'px'); oro.style.setProperty('--viaje', (th * n) + 'px');
-        oro.style.setProperty('--fl', (8 + (i % 3) * 1.2) + 's'); oro.style.setProperty('--fd', (-i * 2.3) + 's'); }
+        [].forEach.call(oro.children, function(d, j){ d.style.setProperty('--fd', (parseFloat(d.style.getPropertyValue('--fd')) - i * 1.3) + 's'); }); }
     });
   }
   mide(); addEventListener('resize', mide); setTimeout(mide, 800);
