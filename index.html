@@ -2212,20 +2212,20 @@ html body .cd-lbl{font-size:13px !important;font-weight:600 !important;color:#55
 <section id="itinerario" aria-label="Itinerario de la boda">
       <h2 class="title fu">Itinerario</h2>
       <div class="ornament-divider fu" aria-hidden="true"><div class="line"></div><div class="diamond"></div><div class="line"></div></div>
-      <ol class="tl" role="list">
+      <ol class="tl" role="list"><li class="tl-prog" aria-hidden="true"></li>
         <li class="tl-row tl-a fu">
           <div class="tl-time"><span>4:00 p.m.</span></div>
-          <div class="tl-node" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M10 4h4"/><path d="M6 21V11l6-5 6 5v10"/><path d="M10 21v-4a2 2 0 014 0v4"/><path d="M3 21h18"/></svg></div>
+          <div class="tl-node" aria-hidden="true"><img class="tl-ic" src="assets/premium/ic-iglesia.webp" alt="" width="120" height="120" decoding="async"></div>
           <div class="tl-info"><p class="tl-ev">Ceremonia religiosa</p><p class="tl-pl">Parroquia de San Miguel Arcángel</p></div>
         </li>
         <li class="tl-row tl-b fu">
           <div class="tl-time"><span>6:00 p.m.</span></div>
-          <div class="tl-node" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h4l-.4 5a1.6 1.6 0 01-3.2 0z"/><path d="M9 10v8M6.5 18h5"/><path d="M13 5h4l-.4 5a1.6 1.6 0 01-3.2 0z"/><path d="M15 12v7M12.5 19h5"/></svg></div>
+          <div class="tl-node" aria-hidden="true"><img class="tl-ic" src="assets/premium/ic-copa.webp" alt="" width="120" height="120" decoding="async"></div>
           <div class="tl-info"><p class="tl-ev">Recepción</p><p class="tl-pl">Finca Santa María</p></div>
         </li>
         <li class="tl-row tl-a fu">
           <div class="tl-time"><span>6:30 p.m.</span></div>
-          <div class="tl-node" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="5"/><path d="M3 4v5a2 2 0 002 2v9M5 4v3M21 4c-1.5 0-2.8 1.8-2.8 4.5S19 12 20 12v8"/></svg></div>
+          <div class="tl-node" aria-hidden="true"><img class="tl-ic" src="assets/premium/ic-plato.webp" alt="" width="120" height="120" decoding="async"></div>
           <div class="tl-info"><p class="tl-ev">Cena</p><p class="tl-pl">Finca Santa María</p></div>
         </li>
       </ol>
@@ -3483,6 +3483,22 @@ html body main#main-content #itinerario .tl p{text-align:inherit !important}
 html body footer.lp-sec-seda{background-image:linear-gradient(rgba(6,6,8,.25),rgba(6,6,8,.25)),url(assets/premium/mg-pie-b.webp) !important;background-position:center top !important}
 html body footer.lp-sec-seda .ft-names,html body footer.lp-sec-seda .ft-names *{background:none !important;color:#F6E7A6 !important;-webkit-text-fill-color:#F6E7A6 !important;opacity:1 !important;
   text-shadow:0 0 14px rgba(0,0,0,.95),0 2px 5px rgba(0,0,0,.85) !important;animation:none !important}
+
+/* itinerario: iconos de fernanda-y-ricardo en dorado + efecto al scrollear */
+#itinerario .tl-ic{width:30px;height:30px;position:relative;display:block;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+#itinerario .tl-prog{position:absolute;left:50%;top:-14px;bottom:-14px;width:2px;margin-left:-1px;list-style:none;z-index:0;pointer-events:none;
+  background:linear-gradient(to bottom,#F6E7A6,#D4AF37 60%,#F6E7A6);box-shadow:0 0 8px rgba(246,231,166,.55);transform-origin:top;transform:scaleY(1)}
+#itinerario .tl.tl-js .tl-prog{transform:scaleY(var(--p,0))}
+#itinerario .tl-node::before{transition:background .7s ease,box-shadow .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+#itinerario .tl.tl-js .tl-row .tl-node{transform:scale(.55);opacity:.35;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .7s ease}
+#itinerario .tl.tl-js .tl-row.on .tl-node{transform:scale(1);opacity:1}
+#itinerario .tl.tl-js .tl-row.on .tl-node::before{background:#17140C;box-shadow:0 0 0 3px #0D0D10,0 0 0 4px rgba(246,231,166,.9),0 0 18px 2px rgba(212,175,55,.45),0 6px 18px rgba(0,0,0,.6)}
+#itinerario .tl.tl-js .tl-time,#itinerario .tl.tl-js .tl-info{opacity:0;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+#itinerario .tl.tl-js .tl-a .tl-time,#itinerario .tl.tl-js .tl-b .tl-info{transform:translateX(-26px)}
+#itinerario .tl.tl-js .tl-a .tl-info,#itinerario .tl.tl-js .tl-b .tl-time{transform:translateX(26px)}
+#itinerario .tl.tl-js .tl-row.on .tl-time,#itinerario .tl.tl-js .tl-row.on .tl-info{opacity:1;transform:none}
+#itinerario .tl.tl-js .tl-row.on .tl-info{transition-delay:.12s}
+@media (prefers-reduced-motion:reduce){#itinerario .tl.tl-js .tl-prog{transform:scaleY(1)}#itinerario .tl.tl-js .tl-row *{opacity:1 !important;transform:none !important}}
 </style>
 <script>
 /* Va ANTES del kit Luz Premium (el kit parte .lp-cascada y anima .lp-glints) y después de la seda alternada. */
@@ -4445,6 +4461,28 @@ window.LP_CONFIG = {
     setTimeout(arrancar,2500);
   }
   document.addEventListener('invitacion:abierta',alAbrir);
+})();
+</script>
+<script>
+/* itinerario: la línea se dibuja con el scroll y cada evento se enciende al llegar */
+(function(){
+  var tl=document.querySelector('#itinerario .tl'); if(!tl) return;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  tl.classList.add('tl-js');
+  var rows=[].slice.call(tl.querySelectorAll('.tl-row')), raf=0;
+  function upd(){
+    raf=0;
+    var r=tl.getBoundingClientRect(), vh=innerHeight, punta=vh*0.72;
+    var p=Math.max(0,Math.min(1,(punta-r.top)/r.height));
+    tl.style.setProperty('--p',p.toFixed(4));
+    rows.forEach(function(row){
+      var n=row.querySelector('.tl-node').getBoundingClientRect(), c=n.top+n.height/2;
+      row.classList.toggle('on', c < punta);
+    });
+  }
+  function pide(){ if(!raf) raf=requestAnimationFrame(upd); }
+  addEventListener('scroll',pide,{passive:true}); addEventListener('resize',pide);
+  upd(); setTimeout(upd,600);
 })();
 </script>
 </body>
